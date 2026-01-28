@@ -1,0 +1,52 @@
+[
+  {
+    "lead_id": "L001",
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "phone": "+1 (555) 234-5678",
+    "service_interested": "Web Development",
+    "status": "new",
+    "created_date": "2025-01-15",
+    "notes": "Interested in e-commerce platform"
+  },
+  {
+    "lead_id": "L002",
+    "name": "Sarah Johnson",
+    "email": "sarah.j@example.com",
+    "phone": "+1 (555) 345-6789",
+    "service_interested": "Mobile App Development",
+    "status": "contacted",
+    "created_date": "2025-01-18",
+    "notes": "Needs iOS app for fitness tracking"
+  },
+  {
+    "lead_id": "L003",
+    "name": "Michael Chen",
+    "email": "m.chen@example.com",
+    "phone": "+1 (555) 456-7890",
+    "service_interested": "AI/ML Solutions",
+    "status": "qualified",
+    "created_date": "2025-01-20",
+    "notes": "Looking for recommendation engine"
+  },
+  {
+    "lead_id": "L004",
+    "name": "Emily Davis",
+    "email": "emily.davis@example.com",
+    "phone": "+1 (555) 567-8901",
+    "service_interested": "Cloud Infrastructure",
+    "status": "new",
+    "created_date": "2025-01-22",
+    "notes": "AWS migration project"
+  },
+  {
+    "lead_id": "L005",
+    "name": "Robert Wilson",
+    "email": "r.wilson@example.com",
+    "phone": "+1 (555) 678-9012",
+    "service_interested": "Data Analytics",
+    "status": "contacted",
+    "created_date": "2025-01-25",
+    "notes": "Dashboard for sales metrics"
+  }
+]

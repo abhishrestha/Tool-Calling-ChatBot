@@ -1,0 +1,38 @@
+{
+  "company_name": "Fly Your Tech",
+  "address": "123 Innovation Drive, Tech City, TC 12345",
+  "phone_number": "+1 (555) 123-4567",
+  "email": "info@flyyourtech.com",
+  "tech_services": [
+    {
+      "service_name": "Web Development",
+      "description": "Custom web applications using modern frameworks",
+      "starting_price": 5000
+    },
+    {
+      "service_name": "Mobile App Development",
+      "description": "iOS and Android native and cross-platform apps",
+      "starting_price": 8000
+    },
+    {
+      "service_name": "Cloud Infrastructure",
+      "description": "AWS, Azure, and GCP setup and migration",
+      "starting_price": 3000
+    },
+    {
+      "service_name": "Data Analytics",
+      "description": "Business intelligence and data visualization",
+      "starting_price": 4000
+    },
+    {
+      "service_name": "AI/ML Solutions",
+      "description": "Machine learning models and AI integration",
+      "starting_price": 10000
+    },
+    {
+      "service_name": "DevOps & CI/CD",
+      "description": "Automated deployment pipelines and infrastructure",
+      "starting_price": 3500
+    }
+  ]
+}
